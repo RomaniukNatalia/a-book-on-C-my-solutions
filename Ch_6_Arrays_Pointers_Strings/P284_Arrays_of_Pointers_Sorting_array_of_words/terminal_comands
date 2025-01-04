@@ -1,0 +1,3 @@
+gcc -o sort_words -pedantic -std=gnu99 -Wall -Werror main.c sort.h sort.c error.c swap.c wrt.c
+
+./sort_words < input

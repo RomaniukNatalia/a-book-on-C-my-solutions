@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1641240698 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p326_exercise_40_arrays_of_pointers_to_functions\bisection.c
+	"find_roots.h"
+
+1642598721 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p326_exercise_40_arrays_of_pointers_to_functions\find_roots.h
+	<assert.h>
+	<math.h>
+	<stdio.h>
+
+1641240920 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p326_exercise_40_arrays_of_pointers_to_functions\fct.c
+	"find_roots.h"
+
+1641240999 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p326_exercise_40_arrays_of_pointers_to_functions\main.c
+	"find_roots.h"
+

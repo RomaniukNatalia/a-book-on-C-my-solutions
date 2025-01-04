@@ -1,0 +1,125 @@
+To create a more secure encryption system in C, you can use the Advanced Encryption Standard (AES), which is widely regarded as secure. We'll use the OpenSSL library to implement AES encryption and decryption. Here's a simple example to get you started:
+
+### Step 1: Install OpenSSL
+Make sure you have OpenSSL installed on your system. You can install it using your package manager. For example, on Ubuntu, you can use:
+```sh
+sudo apt-get install libssl-dev
+```
+
+### Step 2: Write the C Program
+Here's a basic C program that uses OpenSSL to encrypt and decrypt a message using AES:
+
+```c
+#include <openssl/conf.h>
+#include <openssl/evp.h>
+#include <openssl/err.h>
+#include <string.h>
+
+void handleErrors(void) {
+    ERR_print_errors_fp(stderr);
+    abort();
+}
+
+int encrypt(unsigned char *plaintext, int plaintext_len, unsigned char *key,
+            unsigned char *iv, unsigned char *ciphertext) {
+    EVP_CIPHER_CTX *ctx;
+
+    int len;
+    int ciphertext_len;
+
+    if (!(ctx = EVP_CIPHER_CTX_new())) handleErrors();
+
+    if (1 != EVP_EncryptInit_ex(ctx, EVP_aes_256_cbc(), NULL, key, iv))
+        handleErrors();
+
+    if (1 != EVP_EncryptUpdate(ctx, ciphertext, &len, plaintext, plaintext_len))
+        handleErrors();
+    ciphertext_len = len;
+
+    if (1 != EVP_EncryptFinal_ex(ctx, ciphertext + len, &len)) handleErrors();
+    ciphertext_len += len;
+
+    EVP_CIPHER_CTX_free(ctx);
+
+    return ciphertext_len;
+}
+
+int decrypt(unsigned char *ciphertext, int ciphertext_len, unsigned char *key,
+            unsigned char *iv, unsigned char *plaintext) {
+    EVP_CIPHER_CTX *ctx;
+
+    int len;
+    int plaintext_len;
+
+    if (!(ctx = EVP_CIPHER_CTX_new())) handleErrors();
+
+    if (1 != EVP_DecryptInit_ex(ctx, EVP_aes_256_cbc(), NULL, key, iv))
+        handleErrors();
+
+    if (1 != EVP_DecryptUpdate(ctx, plaintext, &len, ciphertext, ciphertext_len))
+        handleErrors();
+    plaintext_len = len;
+
+    if (1 != EVP_DecryptFinal_ex(ctx, plaintext + len, &len)) handleErrors();
+    plaintext_len += len;
+
+    EVP_CIPHER_CTX_free(ctx);
+
+    return plaintext_len;
+}
+
+int main(void) {
+    unsigned char *key = (unsigned char *)"01234567890123456789012345678901";
+    unsigned char *iv = (unsigned char *)"0123456789012345";
+
+    unsigned char *plaintext = (unsigned char *)"This is a secret message.";
+    unsigned char ciphertext[128];
+    unsigned char decryptedtext[128];
+
+    int decryptedtext_len, ciphertext_len;
+
+    ciphertext_len = encrypt(plaintext, strlen((char *)plaintext), key, iv, ciphertext);
+
+    decryptedtext_len = decrypt(ciphertext, ciphertext_len, key, iv, decryptedtext);
+
+    decryptedtext[decryptedtext_len] = '\0';
+
+    printf("Decrypted text is: %s\n", decryptedtext);
+
+    return 0;
+}
+```
+
+### Explanation
+- **Encryption and Decryption Functions**: The `encrypt` and `decrypt` functions use AES-256-CBC mode for encryption and decryption.
+- **Key and IV**: The key is 32 bytes (256 bits) and the IV (Initialization Vector) is 16 bytes (128 bits).
+- **Error Handling**: The `handleErrors` function prints any errors that occur during encryption or decryption.
+
+### Compilation
+Compile the program with the OpenSSL library:
+```sh
+gcc -o encrypt encrypt.c -lssl -lcrypto
+```
+
+### Running the Program
+Run the compiled program:
+```sh
+./encrypt
+```
+
+This program demonstrates basic encryption and decryption using AES. For a more secure system, consider using secure key management practices and additional security measures¹².
+
+If you have any questions or need further assistance, feel free to ask!
+
+Source: Conversation with Copilot, 7/19/2024
+(1) security - What is the best way to encrypt a text file in C/C++ .... https://stackoverflow.com/questions/1052184/what-is-the-best-way-to-encrypt-a-text-file-in-c-c.
+(2) What is the best encryption library in C/C++? - Stack Overflow. https://stackoverflow.com/questions/180870/what-is-the-best-encryption-library-in-c-c.
+(3) Public Key Encryption - GeeksforGeeks. https://www.geeksforgeeks.org/public-key-encryption/.
+(4) AES Encryption and Decryption in C - hatchjs.com. https://hatchjs.com/aes-encryption-decryption-c/.
+(5) Exploring C Programming Encryption - MarketSplash. https://marketsplash.com/c-programming-encryption/.
+(6) undefined. http://www.cryptopp.com/%29.
+(7) github.com. https://github.com/icidicf/develop/tree/47050ed21edbef6a3d76a79bc303b1875ade630c/bricks%2Fsecurity%2Faes%2Fwith_padding%2FC_implement%2Fopenssl_evp_aes_padding.c.
+(8) github.com. https://github.com/ceneri/Computer-Security/tree/a086127dd57ed4fd94b7cba18a26b0acdf21a4fb/Lab3%2FPhase1%2Fcrypto.c.
+(9) github.com. https://github.com/akrayan/Others-C-Projects/tree/5e6b02c63372ad4189846f0a0aef57583a242f4f/security-pamela%2Fencode%2Fsrc%2Fdecode%2Fcrypto.c.
+(10) github.com. https://github.com/jannengm/CIS457_project3/tree/fa36ee53de2b5b03850f9b1f32e16a7322b7c559/encrypt_examples%2Fcryptotest.c.
+(11) en.wikipedia.org. https://en.wikipedia.org/wiki/Encryption.

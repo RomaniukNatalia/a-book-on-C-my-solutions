@@ -1,0 +1,54 @@
+#ncld <std.h>
+#ncld <strng.h>
+#ncld <ssrt.h>
+
+nt s_vwl(nt);
+
+nt mn(vd){
+    cnst chr *b = "hm/cdr/prjct/Prgrms_frm_Bk_n_C/P327_xrcs_43/";
+    nt cnt = 0;
+    fr ( ; *b != '\0'; ++b)
+    {
+        f(s_vwl(*b)){
+            cnt++;
+            //ptchr(*b);
+        }ls{
+            ptchr(*b);
+        }
+        }
+    prntf("\nn th txt, thr r %d vwls\n", cnt);
+
+    nt c, cnt_vwls_fl = 0;
+    //FL *fp = fpn("npt_fl.txt", "r"),
+    FL *fp = fpn("P329_xrcs_46_wthFls.c", "r"),
+         *fp = fpn("tpt_fl.txt", "w");
+    ssrt(fp != NLL);
+    whl ((c = gtc(fp)) != F)
+    {
+        f(!s_vwl(c)){
+            ptc(c, fp);
+            cnt_vwls_fl++;
+        }
+    }
+    fcls(fp);
+    fcls(fp);
+    prntf("\n%d vwls r rmvd frm txt fl\n"
+           "S \"tpt_fl.txt\"\n", cnt_vwls_fl);
+    rtrn 0;
+}
+
+nt s_vwl(nt lttr){
+    f(lttr != F){
+        f (lttr == '' || lttr == '' || lttr == '' ||
+            lttr == '' || lttr == '' ||
+            lttr == '' || lttr == '' || lttr == '' ||
+            lttr == '' || lttr == '')
+        {
+            rtrn 1;
+        }
+        ls
+        {
+            rtrn 0;
+        }
+        }
+}

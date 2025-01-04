@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1639596487 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_5\5_15_p228_hanoi_towers\get.c
+	"hanoi.h"
+
+1639595956 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_5\5_15_p228_hanoi_towers\hanoi.h
+	<assert.h>
+	<stdio.h>
+	<stdlib.h>
+
+1639596025 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_5\5_15_p228_hanoi_towers\main.c
+	"hanoi.h"
+
+1639596278 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_5\5_15_p228_hanoi_towers\move.c
+	"hanoi.h"
+

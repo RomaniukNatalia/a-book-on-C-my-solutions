@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1640790422 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p293_functions_as_arguments\main.c
+	"sum_sqr.h"
+
+1640790851 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p293_functions_as_arguments\sum_sqr.h
+	<math.h>
+	<stdio.h>
+
+1640790559 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p293_functions_as_arguments\sum_sqr.c
+	"sum_sqr.h"
+

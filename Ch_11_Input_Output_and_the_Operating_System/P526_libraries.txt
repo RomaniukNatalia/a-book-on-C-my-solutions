@@ -1,0 +1,3 @@
+find /usr/lib -name libc.a
+ar -t /usr/lib/x86_64-linux-gnu/libc.a
+ar -t /usr/lib/x86_64-linux-gnu/libc.a | wc

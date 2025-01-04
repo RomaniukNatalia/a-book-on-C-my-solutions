@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1643728480 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_8\p411_accessing_members_of_a_structure\main.c
+	<stdio.h>
+	<stdlib.h>
+	"class_info.h"
+
+1643727399 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_8\p411_accessing_members_of_a_structure\class_info.h
+
+1643727397 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_8\p411_accessing_members_of_a_structure\fail.c
+	"class_info.h"
+

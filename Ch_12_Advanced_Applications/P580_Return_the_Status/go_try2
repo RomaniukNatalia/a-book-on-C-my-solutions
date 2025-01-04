@@ -1,0 +1,24 @@
+#!/bin/bash
+
+# Experiment with the status.
+echo ---
+echo At the top: status = $?
+./a.out
+echo ---
+echo After ./a.out: status = $?
+./a.out
+val=$?
+echo ---
+echo After ./a.out again: val = $val
+echo ""
+echo ---
+echo "To exit from the while loop, input 0."
+
+while [ $val -ne 0 ]
+do
+    ./a.out
+    val=$?
+    echo "In the loop: val = $val"
+done
+
+#./go_try2

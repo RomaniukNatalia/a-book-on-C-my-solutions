@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1640796365 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\bisection.c
+	"find_root.h"
+
+1640795559 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\find_root.h
+	<assert.h>
+	<stdio.h>
+
+1640796493 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\fct.c
+	"find_root.h"
+
+1640802864 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\main.c
+	"kepler.h "
+
+1640802365 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\kepler.c
+	"kepler.h"
+
+1640802662 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p300_kepler_equation\kepler.h
+	<assert.h>
+	<math.h>
+	<stdio.h>
+

@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1642613405 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p296_bisection_method_for_finding_root\bisection.c
+	"find_root.h"
+
+1640795559 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p296_bisection_method_for_finding_root\find_root.h
+	<assert.h>
+	<stdio.h>
+
+1640796493 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p296_bisection_method_for_finding_root\fct.c
+	"find_root.h"
+
+1642613587 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p296_bisection_method_for_finding_root\main.c
+	"find_root.h"
+

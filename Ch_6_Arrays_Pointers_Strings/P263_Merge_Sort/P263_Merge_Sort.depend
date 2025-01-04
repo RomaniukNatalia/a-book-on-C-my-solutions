@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1640347079 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p263_merge_sort\main.c
+	"mergesort.h"
+
+1640346954 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p263_merge_sort\mergesort.h
+	<assert.h>
+	<stdio.h>
+	<stdlib.h>
+
+1640345919 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p263_merge_sort\merge.c
+	"mergesort.h"
+
+1640345919 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p263_merge_sort\wrt.c
+	"mergesort.h"
+
+1640346954 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p263_merge_sort\mergesort.c
+	"mergesort.h"
+

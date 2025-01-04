@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1640345919 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\merge.c
+	"mergesort.h"
+
+1641762949 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\mergesort.h
+	<assert.h>
+	<stdio.h>
+	<stdlib.h>
+
+1641753503 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\mergesort.c
+	"mergesort.h"
+
+1640345919 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\wrt.c
+	"mergesort.h"
+
+1641762060 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\decomposition.c
+	"mergesort.h"
+
+1641764454 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\main.c
+	"mergesort.h"
+
+1641763136 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p315_exercise_16_merge_sort_for_array_of_any_size\mergesort_for_any_size.c
+	"mergesort.h"
+

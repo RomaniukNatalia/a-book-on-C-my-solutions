@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1642956307 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_7\p338_ printing_an_int_bitwise\main.c
+	"bit_pack_int.h"
+
+1642788851 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_7\p338_ printing_an_int_bitwise\pack_bits.c
+	"bit_pack_int.h"
+
+1642786938 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_7\p338_ printing_an_int_bitwise\bit_print.c
+	"bit_pack_int.h"
+
+1642789086 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_7\p338_ printing_an_int_bitwise\bit_pack_int.h
+	<stdio.h>
+	<stdlib.h>
+	<limits.h>
+

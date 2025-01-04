@@ -1,0 +1,74 @@
+To create a more secure encryption system using the `crypt.h` library in C, you can use the `crypt` function for password hashing. Here's a simple example to demonstrate how to use this library:
+
+### Step 1: Install the Necessary Library
+Make sure you have the necessary library installed. On most Linux systems, you can install it using:
+```sh
+sudo apt-get install libxcrypt-dev
+```
+
+### Step 2: Write the C Program
+Here's a basic C program that uses the `crypt` function to hash a password:
+
+```c
+#include <stdio.h>
+#include <crypt.h>
+#include <string.h>
+
+int main() {
+    const char *password = "my_secure_password";
+    const char *salt = "$6$random_salt$"; // Use a proper salt in real applications
+
+    // Hash the password
+    char *hashed_password = crypt(password, salt);
+
+    if (hashed_password == NULL) {
+        perror("crypt");
+        return 1;
+    }
+
+    printf("Hashed password: %s\n", hashed_password);
+
+    // Verify the password
+    if (strcmp(hashed_password, crypt(password, salt)) == 0) {
+        printf("Password verified successfully.\n");
+    } else {
+        printf("Password verification failed.\n");
+    }
+
+    return 0;
+}
+```
+
+### Explanation
+- **`crypt` Function**: This function hashes the password using the specified salt. The salt determines the hashing algorithm and adds randomness to the hash.
+- **Salt**: In this example, the salt is `$6$random_salt$`, which specifies SHA-512 hashing. In real applications, you should generate a unique salt for each password.
+- **Password Verification**: The program hashes the input password again and compares it with the stored hash to verify the password.
+
+### Compilation
+Compile the program with the crypt library:
+```sh
+gcc -o secure_encrypt secure_encrypt.c -lcrypt
+```
+
+### Running the Program
+Run the compiled program:
+```sh
+./secure_encrypt
+```
+
+This program demonstrates basic password hashing and verification using the `crypt` function from the `crypt.h` library. For a more secure system, consider using stronger hashing algorithms and proper salt management¹².
+
+If you have any questions or need further assistance, feel free to ask!
+
+Source: Conversation with Copilot, 7/19/2024
+(1) crypt(3) - Linux manual page - man7.org. https://www.man7.org/linux/man-pages/man3/crypt.3.html.
+(2) c - Using crypt() from crypt.h - Stack Overflow. https://stackoverflow.com/questions/44142220/using-crypt-from-crypt-h.
+(3) libcrypt/src/crypt.h at master · caseyscarborough/libcrypt. https://github.com/caseyscarborough/libcrypt/blob/master/src/crypt.h.
+(4) crypt function and link error "undefined reference to 'crypt'". https://stackoverflow.com/questions/2565427/crypt-function-and-link-error-undefined-reference-to-crypt.
+(5) c - how to use crypt( ) method in Linux? - Stack Overflow. https://stackoverflow.com/questions/15549591/how-to-use-crypt-method-in-linux.
+(6) undefined. https://github.com/caseyscarborough/libcrypt.
+(7) crypt.h (GNU Gnulib). https://www.gnu.org/software/gnulib/manual/html_node/crypt_002eh.html.
+(8) Is the crypt () function declared in unistd.h or crypt.h?. https://stackoverflow.com/questions/6127921/is-the-crypt-function-declared-in-unistd-h-or-crypt-h.
+(9) What is the difference between crypt in unistd.h and crypt.h?. https://stackoverflow.com/questions/54475384/what-is-the-difference-between-crypt-in-unistd-h-and-crypt-h.
+(10) undefined. https://www.gnu.org/software/libc/manual/html_node/crypt.html.
+(11) undefined. https://www.gnu.org/software/libc/manual/html_node/DES-Encryption.html.

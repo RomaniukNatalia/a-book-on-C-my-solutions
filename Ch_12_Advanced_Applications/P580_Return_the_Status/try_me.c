@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+#define MARKER ">> "
+
+int main(int argc, char **argv)
+{
+    int val;
+    printf("\n");
+    printf(MARKER " Input an integer: ");
+    scanf("%d", &val);
+    printf(MARKER "Value being returned: %d\n\n", val);
+    return val;
+}
+
+//gcc try_me.c
+/*
+>>  Input an integer: 13
+>> Value being returned: 13
+*/
+//gcc -o try_me try_me.c
+//./try_me

@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1641762060 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\decomposition.c
+	"mergesort.h"
+
+1641921872 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\mergesort.h
+	"time_coparing.h"
+
+1641921942 c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\time_coparing.h
+	<assert.h>
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"mergesort.h"
+
+1640345919 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\merge.c
+	"mergesort.h"
+
+1641753503 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\mergesort.c
+	"mergesort.h"
+
+1641923902 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\mergesort_for_any_size.c
+	"mergesort.h"
+
+1641923902 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\p252_array-bubble-sort_code.c
+	"time_coparing.h"
+
+1641923164 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\time_keeper.c
+	"time_coparing.h"
+
+1641923821 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\wrt.c
+	"mergesort.h"
+
+1641923934 source:c:\arh64\c++\coursera_c_for_everyone_structured_programming_2\programs_kelley_pohl_book_on_c_chapter_6\p316_exercise_19_test_for_relative_efficiency4\main.c
+	"time_coparing.h"
+

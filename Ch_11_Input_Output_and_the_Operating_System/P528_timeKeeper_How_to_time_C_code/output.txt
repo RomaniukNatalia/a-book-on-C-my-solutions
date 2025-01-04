@@ -1,0 +1,12 @@
+Number of multiplies: 100000000
+
+T y p e   f l o a t : 
+
+User time: 0.4 seconds
+Real time: 1.0 seconds
+
+T y p e   d o u b le :
+
+User time: 0.4 seconds
+Real time: 0.0 seconds
+
