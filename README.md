@@ -1,6 +1,6 @@
 # 📘 A Book on C: My Solutions 📘
 
-Welcome to my repository! Here you'll find examples and **my solutions** to exercises from the book _"A Book on C: Programming in C"_ (4th edition) by Al Kelley and Ira Pohl. This book, written by esteemed authors from UC Santa Cruz, is a comprehensive guide to mastering C programming.
+Welcome to my repository! Here you'll find examples and **my solutions** to exercises from the book _"A Book on C: Programming in C"_ (4th edition) by Al Kelley and Ira Pohl. This book, written by esteemed authors from UC Santa Cruz, is a comprehensive guide to mastering C programming (**ANSI C**).
 
 You can find the book on [Amazon](https://www.amazon.com/Book-Programming-4th-Al-Kelley/dp/0201183994) or [Google Books](https://books.google.com.ua/books?id=0FwZAQAAIAAJ).
 
